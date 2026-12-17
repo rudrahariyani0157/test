@@ -1,0 +1,27 @@
+<article class="it">
+  <header class="it-head">
+    <div><small>{{ it.start }} · {{ it.duration }} · {{ it.guests }}</small><h2>{{ it.title }}</h2><p>{{ it.route }}</p></div>
+    <div class="it-price"><b>US$ {{ it.price_pp|floatformat:0 }}</b><span>per person</span><small>Group total US$ {{ it.total|floatformat:0 }} for {{ it.travellers }}</small></div>
+  </header>
+  <div class="phases">{% for p in it.phases %}<div class="{% if p.now %}now{% endif %}"><b>{{ p.when }}</b>{{ p.what }}</div>{% endfor %}</div>
+  <p class="note">{{ it.calving_note }}</p>
+  <h3>Your journey, day by day</h3>
+  {% for d in it.days %}
+  <div class="day"><h4><span>Day {{ d.n }}</span> {{ d.title }}</h4><p>{{ d.body }}</p><small>Meals: {{ d.meals }} · Overnight: {{ d.overnight }}</small></div>
+  {% endfor %}
+  <div class="two"><div><h3>Included</h3><ul>{% for x in it.inclusions %}<li>{{ x }}</li>{% endfor %}</ul></div>
+  <div><h3>Not included</h3><ul>{% for x in it.exclusions %}<li>{{ x }}</li>{% endfor %}</ul></div></div>
+  <h3>Important notes</h3><ul class="small">{% for x in it.notes %}<li>{{ x }}</li>{% endfor %}</ul>
+  {% if staff %}
+  <h3>Operator cost breakdown <small>(visible to staff only)</small></h3>
+  <table class="ops"><thead><tr><th>Item</th><th>Detail</th><th>US$</th></tr></thead><tbody>
+  {% for l in q.lines %}<tr><td>{{ l.label }}</td><td>{{ l.detail }}</td><td>{{ l.amount|floatformat:2 }}</td></tr>{% endfor %}
+  {% if q.margin %}<tr><td>Margin</td><td></td><td>{{ q.margin|floatformat:2 }}</td></tr>{% endif %}
+  <tr class="tot"><td>Total</td><td></td><td>{{ q.total|floatformat:2 }}</td></tr></tbody></table>
+  {% endif %}
+  <div class="actions">
+    <a class="btn" href="/itinerary/{{ trip.pk }}/pdf/">Download PDF</a>
+    <a class="btn ghost" href="/itinerary/{{ trip.pk }}/" target="_blank" rel="noopener">Open shareable page</a>
+    {% if staff %}<a class="btn ghost" href="/itinerary/{{ trip.pk }}/pdf/?view=operator">PDF with operator breakdown</a>{% endif %}
+  </div>
+</article>

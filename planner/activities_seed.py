@@ -1,0 +1,26 @@
+# Taken from the uploaded TANAPA (2023/24) and NCAA tariffs.
+# (key, name, authority, region, unit, kind, adult_nonres, child_nonres, adult_res, child_res, adult_ea_tzs, child_ea_tzs, min_age, note)
+ACTIVITIES = [
+ ("tanapa-balloon", "Hot air balloon safari (Serengeti)", "TANAPA", "serengeti", "pp", "standard", 50, 50, 50, 50, None, None, 8, "Park fee only. The balloon operator's own price is not in the tariff."),
+ ("tanapa-walk-short", "Short guided walk, 1-4 hours (Serengeti)", "TANAPA", "serengeti", "pp", "standard", 20, 10, 20, 10, 5000, 2500, 12, "Ages 12 and over."),
+ ("tanapa-walk-long", "Long guided walk, over 4 hours (Serengeti)", "TANAPA", "serengeti", "pp", "standard", 25, 15, 25, 15, 10000, 5000, 12, "Ages 12 and over."),
+ ("tanapa-night-drive", "Night game drive (Serengeti)", "TANAPA", "serengeti", "pp", "standard", 50, 25, 50, 25, 10000, 5000, 5, "Subject to park guidelines."),
+ ("tanapa-night-walk", "Night nature walk (Serengeti)", "TANAPA", "serengeti", "pp", "standard", 10, None, 10, None, 5000, None, 16, "Ages 16 and over."),
+ ("tanapa-bush-meal", "Bush meal in the park", "TANAPA", "serengeti", "pp", "standard", 5, 5, 5, 5, 5000, 5000, 5, "Fee per person per day."),
+ ("tanapa-sundowner", "Sundowner at a designated spot", "TANAPA", "serengeti", "pp", "standard", 5, 2, 5, 2, 5000, 2000, 5, ""),
+ ("tanapa-rhino", "Special rhino viewing, Moru (Serengeti)", "TANAPA", "serengeti", "pv", "standard", 100, None, 100, None, 100000, None, 5, "Tariff lists US$100 per trip; charged here per vehicle."),
+ ("tanapa-cycling", "Cycling in the park", "TANAPA", "serengeti", "pp", "standard", 25, None, 25, None, 30000, None, 16, "Ages 16 and over."),
+ ("tanapa-guide", "Park ranger / guide service", "TANAPA", "serengeti", "pg", "standard", 20, None, 20, None, 5000, None, 5, "Per group per day: set 'times' to the number of days."),
+ ("ncaa-crater", "Ngorongoro Crater game drive", "NCAA", "ngorongoro", "pv", "crater", 295, None, 295, None, 11800, None, 5, "Crater service fee per vehicle, plus NCAA entry and vehicle permit for the day."),
+ ("ncaa-oldupai", "Oldupai Gorge / Shifting Sand", "NCAA", "ngorongoro", "pp", "standard", 35.40, 11.80, 35.40, 11.80, 5900, 1180, 5, ""),
+ ("ncaa-laetoli", "Laetoli footprints", "NCAA", "ngorongoro", "pp", "standard", 23.60, 11.80, 23.60, 11.80, 5900, 1180, 5, ""),
+ ("ncaa-walk-short", "Short guided walk, 1-4 hours (NCAA)", "NCAA", "ngorongoro", "pp", "standard", 23.60, 11.80, 23.60, 11.80, 11800, 5900, 12, "Ages 12 and over."),
+ ("ncaa-walk-long", "Long guided walk, over 4 hours (NCAA)", "NCAA", "ngorongoro", "pp", "standard", 29.50, 17.70, 29.50, 17.70, 23600, 11800, 12, "Ages 12 and over."),
+ ("ncaa-endoro", "Endoro nature trail and Elephant caves", "NCAA", "ngorongoro", "pp", "standard", 17.70, 11.80, 17.70, 11.80, 11800, 5900, 12, ""),
+ ("ncaa-bush-lunch", "Hot bush lunch permit (NCAA)", "NCAA", "ngorongoro", "pp", "standard", 23.60, 23.60, 23.60, 23.60, 29500, 29500, 5, "Pre-cooked meal served in the crater."),
+ ("ncaa-boma", "Cultural boma visit", "NCAA", "ngorongoro", "pv", "standard", 20, None, 20, None, None, None, 5, "US$20 per vehicle."),
+ ("ncaa-balloon", "Hot air balloon safari (NCAA)", "NCAA", "ngorongoro", "pp", "standard", 39.53, None, 39.53, None, 47200, None, 8, "Park fee only. Ages 8 and over."),
+ ("ncaa-horse", "Horse riding safari (NCAA)", "NCAA", "ngorongoro", "pp", "standard", 11.80, None, 11.80, None, 11800, None, 16, "Ages 16 and over."),
+ ("ncaa-bike", "Mountain biking (NCAA)", "NCAA", "ngorongoro", "pp", "standard", 17.70, None, 17.70, None, 11800, None, 16, "Ages 16 and over."),
+ ("ncaa-sundowner", "Sundowner (NCAA)", "NCAA", "ngorongoro", "pp", "standard", 5.90, 2.36, 5.90, 2.36, 5900, 2360, 5, ""),
+]
